@@ -7,9 +7,10 @@
 **Fullstack Python Developer — AI • Docker/Linux • ESP32/Arduino IoT**
 
 [![Website](https://img.shields.io/badge/Website-jorgearguello.net-0A84FF?style=for-the-badge&logo=safari&logoColor=white)](https://www.jorgearguello.net)
+[![Instagram](https://img.shields.io/badge/Instagram-@al3x__argu-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/al3x_argu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-JorgeArgüello-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jorgearguello1999)
-[![Twitter](https://img.shields.io/badge/Twitter-@al3x__argu-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/al3x_argu)
 [![YouTube](https://img.shields.io/badge/YouTube-@al3x__argu-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@al3x_argu)
+[![Twitter](https://img.shields.io/badge/Twitter-@al3x__argu-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/al3x_argu)
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&center=true&vCenter=true&width=700&height=35&color=0A84FF&lines=Fullstack+Python+Developer+%7C+AI+%26+IoT+Enthusiast;Python+%E2%80%A2+AI+%E2%80%A2+Docker%2FLinux+%E2%80%A2+ESP32%2FArduino;Building+AI+%26+scalable+server+solutions+for+people" alt="Typing SVG" />
 
@@ -135,12 +136,12 @@ Explore all repos: [github.com/JorgeArguello1999?tab=repositories](https://githu
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-contact@jorgearguello.net-0A84FF?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@jorgearguello.net)
-[![Twitter](https://img.shields.io/badge/Twitter-@al3x__argu-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/al3x_argu)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jorge_Argüello-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jorgearguello1999)
 [![Instagram](https://img.shields.io/badge/Instagram-@al3x__argu-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/al3x_argu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jorge_Argüello-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jorgearguello1999)
 [![YouTube](https://img.shields.io/badge/YouTube-@al3x__argu-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@al3x_argu)
+[![Twitter](https://img.shields.io/badge/Twitter-@al3x__argu-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/al3x_argu)
 
-**🌐 Website:** [jorgearguello.net](https://www.jorgearguello.net) · **💼 LinkedIn:** [in/jorgearguello1999](https://www.linkedin.com/in/jorgearguello1999) · **▶️ YouTube:** [@al3x_argu](https://www.youtube.com/@al3x_argu)
+**🌐 Website:** [jorgearguello.net](https://www.jorgearguello.net) · **📸 Instagram:** [@al3x_argu](https://instagram.com/al3x_argu) · **💼 LinkedIn:** [in/jorgearguello1999](https://www.linkedin.com/in/jorgearguello1999) · **▶️ YouTube:** [@al3x_argu](https://www.youtube.com/@al3x_argu)
 
 > **Open to collaborations, freelance, and interesting conversations about Python, AI, Docker/Linux & IoT.** Reach out anytime — let's build something together!
 
@@ -216,6 +217,6 @@ Frontend: `live RSS (api.allorigins.win) -> fallback to ../data/db.json -> ../da
 
 *© 1999 Jorge Argüello · Built with care and accessibility in mind · **Code and content in English** · Focus: **Fullstack Python · AI · Docker/Linux · ESP32/Arduino IoT***
 
-⭐ Star this repo if you like it — and say hi on [Twitter](https://twitter.com/al3x_argu)! PRs and ideas welcome.
+⭐ Star this repo if you like it — and say hi on [Instagram](https://instagram.com/al3x_argu)! PRs and ideas welcome.
 
 </div>
